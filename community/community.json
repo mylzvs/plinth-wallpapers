@@ -5,21 +5,7 @@
       "title": "Community",
       "about": "Wallpapers made by people who use Plinth.",
       "added": "2026-12-10",
-      "wallpapers": [
-        {
-          "id": "community-pipeline-test-a02c87",
-          "title": "Pipeline Test",
-          "width": 2560,
-          "height": 1600,
-          "bytes": 66489,
-          "color": "#4b5a73",
-          "file": "https://mylzvs.github.io/plinth-wallpapers/community/community-pipeline-test-a02c87.jpg",
-          "thumb": "https://mylzvs.github.io/plinth-wallpapers/community/thumbs/community-pipeline-test-a02c87.jpg",
-          "submission": "a02c8769-a330-4b2c-82f5-39e93a8e34e4",
-          "credit": "Claude test",
-          "added": "2026-12-10"
-        }
-      ]
+      "wallpapers": []
     }
   ]
 }
