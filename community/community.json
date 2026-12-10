@@ -5,7 +5,21 @@
       "title": "Community",
       "about": "Wallpapers made by people who use Plinth.",
       "added": "2026-12-10",
-      "wallpapers": []
+      "wallpapers": [
+        {
+          "id": "community-gt3-rs-0a6342",
+          "title": "GT3 RS",
+          "width": 5504,
+          "height": 3072,
+          "bytes": 2198562,
+          "color": "#3a4751",
+          "file": "https://mylzvs.github.io/plinth-wallpapers/community/community-gt3-rs-0a6342.jpg",
+          "thumb": "https://mylzvs.github.io/plinth-wallpapers/community/thumbs/community-gt3-rs-0a6342.jpg",
+          "submission": "0a63429a-1502-49f5-a81d-560d26b218b0",
+          "credit": "Zarek",
+          "added": "2026-12-10"
+        }
+      ]
     }
   ]
 }
