@@ -7,6 +7,32 @@
       "added": "2026-12-10",
       "wallpapers": [
         {
+          "id": "community-fallen-knight-meadow-wallpaper-8bc75f",
+          "title": "Fallen Knight Meadow Wallpaper",
+          "submission": "8bc75f0d-5264-40e1-99b6-891ca988572b",
+          "width": 5504,
+          "height": 3072,
+          "bytes": 3092234,
+          "color": "#463139",
+          "file": "https://mylzvs.github.io/plinth-wallpapers/community/community-fallen-knight-meadow-wallpaper-8bc75f.jpg",
+          "thumb": "https://mylzvs.github.io/plinth-wallpapers/community/thumbs/community-fallen-knight-meadow-wallpaper-8bc75f.jpg",
+          "added": "2026-12-10"
+        },
+        {
+          "id": "community-golden-crowned-figure-21b13e",
+          "title": "Golden Crowned Figure",
+          "submission": "21b13e34-1980-4a4c-b0a0-49307b1674e4",
+          "credit": "Nicolae",
+          "link": "https://wallpics.app/desktop-wallpaper/golden-crowned-figure-wallpaper-41129",
+          "width": 5504,
+          "height": 3072,
+          "bytes": 1390647,
+          "color": "#360b12",
+          "file": "https://mylzvs.github.io/plinth-wallpapers/community/community-golden-crowned-figure-21b13e.jpg",
+          "thumb": "https://mylzvs.github.io/plinth-wallpapers/community/thumbs/community-golden-crowned-figure-21b13e.jpg",
+          "added": "2026-12-10"
+        },
+        {
           "id": "community-gt3-rs-0a6342",
           "title": "GT3 RS",
           "width": 5504,
