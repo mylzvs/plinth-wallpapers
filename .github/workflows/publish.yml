@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "plinth-publisher"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A community
+          git add -A
           git diff --cached --quiet || (git commit -q -m "Community wallpapers: publish and take down" && git push -q)
       - name: Mark them done
         if: steps.prep.outputs.work == 'yes'
