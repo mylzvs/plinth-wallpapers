@@ -1,3 +1,19 @@
 {
-  "setups": []
+  "setups": [
+    {
+      "id": "setup-a-simple-island-9e0c67",
+      "title": "A simple island",
+      "submission": "9e0c6784-d0a8-4c28-8468-720e69378379",
+      "apps": [
+        "swell"
+      ],
+      "width": 2940,
+      "height": 1912,
+      "bytes": 618976,
+      "color": "#3f424b",
+      "file": "https://mylzvs.github.io/plinth-wallpapers/setups/setup-a-simple-island-9e0c67.jpg",
+      "thumb": "https://mylzvs.github.io/plinth-wallpapers/setups/thumbs/setup-a-simple-island-9e0c67.jpg",
+      "added": "2026-12-10"
+    }
+  ]
 }
