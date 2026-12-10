@@ -1,0 +1,46 @@
+# Copies wallpapers that Kojo picked on plinth-vert.vercel.app/review/ from the
+# submissions store (Supabase) to this repo, which GitHub Pages serves for free.
+# Also takes down ones marked "removed". Runs every 15 minutes; each run also
+# keeps the free Supabase project from pausing for inactivity.
+name: Publish community wallpapers
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for picked and removed wallpapers
+        id: prep
+        run: node scripts/publish.mjs prepare
+      - name: Install ImageMagick
+        if: steps.prep.outputs.work == 'yes'
+        run: command -v magick || command -v convert || (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick)
+      - name: Process pictures
+        if: steps.prep.outputs.work == 'yes'
+        run: node scripts/publish.mjs process
+      - name: Commit and push
+        if: steps.prep.outputs.work == 'yes'
+        run: |
+          git config user.name "plinth-publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A community
+          git diff --cached --quiet || (git commit -q -m "Community wallpapers: publish and take down" && git push -q)
+      - name: Mark them done
+        if: steps.prep.outputs.work == 'yes'
+        run: node scripts/publish.mjs finalize
+      - name: Keep this schedule from being switched off after 60 quiet days
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/publish.yml/enable" || true
